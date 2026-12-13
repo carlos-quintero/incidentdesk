@@ -11,13 +11,13 @@ Write the plan to `docs/plans/<issue_number>.md` with these sections, in this or
 ## Goal
 One sentence: what is different when your work is done.
 
-# Steps
+## Steps
 Numbered steps. Each step names the file it changes.
 
-# Tests
+## Tests
 For each success criterion of the issue, the test that proves it.
 
-# Risks
+## Risks
 What could break, and how a reviewer will notice.
 
 ## Out of scope
